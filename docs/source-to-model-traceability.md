@@ -19,4 +19,4 @@
 | Handover / Transfer of Operational Control                | separate schemas/boundaries             | distinction tests                         | Complete core                              |
 | Change/profile/extension/manifest                         | schemas and semantic validator          | fixtures/history/hash tests               | Complete                                   |
 
-Exact source-clause mapping to controlled ICxA editions/revisions remains open pending access and authorization. See `specification/icxa-alignment.md`.
+The [supplied-source register](supplied-source-register.md) records available source copies and printed editions. Exact source-clause mapping and profile approval remain subject to ICxA review; source access alone does not establish conformance. See `specification/icxa-alignment.md`.

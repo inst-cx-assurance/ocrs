@@ -16,3 +16,7 @@ Recommended import flow:
 Exporters should canonicalize timestamps with a timezone, preserve unknown declared extensions losslessly, retain prior versions, and keep external evidence outside the package unless embedding is explicitly required. Content hashing uses recursively sorted JSON object keys and excludes `manifest.contentHash` itself.
 
 The reference toolchain uses Node 22, TypeScript, `tsx`, Ajv 8, and Vitest. These are implementation choices, not protocol requirements.
+
+## Standards and Body of Knowledge references
+
+The [supplied-source register](supplied-source-register.md) identifies the reviewed document copies and the relevant ICXA-34230 implementation guide. Use its project-mapping notes alongside the existing v0.1 contract. Guidance status does not add fields, change authority roles, or establish profile approval.
